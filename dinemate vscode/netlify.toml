@@ -1,0 +1,15 @@
+[build]
+  command = "echo 'No build step required - using vanilla ES6 modules'"
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
+
+[env]
+  VITE_ENV = "production"
+
+[[edge_functions]]
+  path = "/*"
+  function = "set-security-headers"
